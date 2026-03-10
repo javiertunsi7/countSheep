@@ -5,8 +5,8 @@ public class countSheep {
 
     public static String countSheep(List<Boolean> list) {
         int count = 0;
-        for (Boolean b : list) {
-            if (b) {
+        for (Boolean isSheep  : list) {
+            if (isSheep ) {
                 count++;
             }
         }
